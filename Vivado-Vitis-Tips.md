@@ -2,6 +2,8 @@
 
 add information about Vivados quirks
 
-## Vitis
+# Vitis
 
-add information about Vitis quirks
+## General Tips
+
+### Starting A Multicore CPU
