@@ -73,7 +73,7 @@ The output of the test code reports:
 - normalized score
 - CPU latency
 
-This gives both functional verification of the image recognition algorithm and performance measurements of the hardware communication path.
+Our test with the designed matrix multiplication IP ended with an end-to-end latency of 0.041s and when the same algorithm is performed only in software on the MicroBlaze V processor we receieved a latency of 0.12s. Displaying an improvement in latency of around 3x when the accelerator is used properly.
 
 ## Summary
 This test demonstrates a hardware/software co-design flow where:
