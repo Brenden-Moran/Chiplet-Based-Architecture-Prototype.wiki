@@ -5,14 +5,14 @@ Add another microblaze V to your block diagram and configure it as desired. A go
 * you can have both CPUs reset to the same vector so long as at that vector you have some mechanism to identify the core using the mhartid and send it elsewhere. With this method however it becomes more tedious to load ELFs as you have to specify where they need to be loaded in Vitis.
 
 ### Core Identificaiton code
-
+```c
     #include <stdint.h>
     uint32_t coreID() {
         uint32_t id;
         __asm__ volatile ("csrr %0, mhartid" : "=r" (id));
         return id;
     }
-
+```
 ## Configuration Tree
 
 * Microblaze Configuration
