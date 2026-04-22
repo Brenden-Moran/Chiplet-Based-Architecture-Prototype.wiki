@@ -2,7 +2,16 @@
 Add another microblaze V to your block diagram and configure it as desired. A good practice is to set each core to have a different hardware thread ID which can be changed under advanced settings, interrupts and reset, mhartid. This special register can be used to identify a core in software. On the same page edit the reset vector for the each CPU will need a different reset vector far enough apart to not interfere with each other. Next run auto connect and build the bitstream.
 
 ## Additional Notes
-* you can have both CPUs reset to the same vector so long as at that vector you have some mechanism to identify the core and send it elsewhere. With this method however it becomes more tedious to load ELFs as you have to specify where they need to be loaded in Vitis.
+* you can have both CPUs reset to the same vector so long as at that vector you have some mechanism to identify the core using the mhartid and send it elsewhere. With this method however it becomes more tedious to load ELFs as you have to specify where they need to be loaded in Vitis.
+
+### Core Identificaiton code
+
+    #include <stdint.h>
+    uint32_t coreID() {
+        uint32_t id;
+        __asm__ volatile ("csrr %0, mhartid" : "=r" (id));
+        return id;
+    }
 
 ## Configuration Tree
 
