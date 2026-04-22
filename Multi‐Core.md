@@ -20,5 +20,6 @@ Each core will need its own project in vitis. Vitis will only allow one core to 
 
 ## Non-Cache Coherency Communicatoin
 Without cache coherency you will have to invalidate or flush memory ranges to pull or send to RAM. this is done with these functions:
+
      `Xil_DCacheInvalidateRange(UINTPTR ptr, int bytes); // before ram read`
      `Xil_DCacheFlushRange(UINTPTR ptr, int bytes); // after ram write`
