@@ -10,4 +10,4 @@
 * We recommend making a HelloWorld application as it will create basic initializers for you, this is part of the reason for updated memory map issues
 
 ## Starting A Multi core CPU
-Go to the launcher.json for one of your CPU cores. Add another processor to the table and set it to your second CPU, next point the application to the second ELF file and copy over all the check boxes from the first CPU. Now you should be able to launch.
+Go to launcher.json for one of your applications. Add another processor to the table and set it to your second CPU, next point the application to the second ELF file and copy over all the check boxes from the first CPU. Now you should be able to launch.
