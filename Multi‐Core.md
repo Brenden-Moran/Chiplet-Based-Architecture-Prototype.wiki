@@ -13,13 +13,14 @@ Add another microblaze V to your block diagram and configure it as desired. A go
             * reset vector
 
 ## Cache Coherency
-Cache coherency is highly recommend for multi-core projects. Without it you will have to manually flush and invalidate cache to communicate between the cores. Cache coherency requires specific options to be enabled and disable to work, check the microblaze documentation for the specific requirements. Although cache coherency makes multi-core programming easier some FPGAs do not support it.
+Cache coherency is highly recommend for multi-core projects using caches. Without it you will have to manually flush and invalidate cache to communicate between the cores. Cache coherency requires specific options to be enabled and disable to work, check the microblaze documentation for the specific requirements. Although cache coherency makes multi-core programming easier some FPGAs do not support it.
 
 # Multi-Core in Vitis
 Each core will need its own project in vitis. Vitis will only allow one core to be added to a platform on creation so you will have to add the other in the configuration after creation. Next you can now create core specific applications and launch them together by editing one of the applications launch.json to include all platform ELFs.
 
-## Non-Cache Coherency Communicatoin
-Without cache coherency you will have to invalidate or flush memory ranges to pull or send to RAM. this is done with these functions:
+## Non-Cache Coherency Communication
+Without cache coherency you will have to invalidate or flush memory ranges to pull or send to RAM for in. This is nessicary as the cache will only ever flush or invalidate when it has reason to. This occurs when data has been pushed out of cache due to lack of use or first time used since the start or a flush. To manually manage cache use the code below:
 
-     `Xil_DCacheInvalidateRange(UINTPTR ptr, int bytes); // before ram read`
-     `Xil_DCacheFlushRange(UINTPTR ptr, int bytes); // after ram write`
+     `#include "xil_cache.h"
+     `Xil_DCacheInvalidateRange(address, length); // before ram read`
+     `Xil_DCacheFlushRange(address, length); // after ram write`
