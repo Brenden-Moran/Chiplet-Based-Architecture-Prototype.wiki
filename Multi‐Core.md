@@ -18,3 +18,7 @@ Cache coherency is highly recommend for multi-core projects. Without it you will
 # Multi-Core in Vitis
 Each core will need its own project in vitis. Vitis will only allow one core to be added to a platform on creation so you will have to add the other in the configuration after creation. Next you can now create core specific applications and launch them together by editing one of the applications launch.json to include all platform ELFs.
 
+## Non-Cache Coherency Communicatoin
+Without cache coherency you will have to invalidate or flush memory ranges to pull or send to RAM. this is done with these functions:
+     Xil_DCacheInvalidateRange(UINTPTR ptr, int bytes); // before ram read
+     Xil_DCacheFlushRange(UINTPTR ptr, int bytes); // after ram write
