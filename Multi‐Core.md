@@ -11,4 +11,6 @@ Add another microblaze V to your block diagram and configure it as desired. A go
         * Interrupts and Reset
             * mhartid
             * reset vector
+# Multi-Core in Vitis
+Each core will need its own project in vitis. Vitis will only allow one core to be added to a platform on creation so you will have to add the other in the configuration after creation. Next you can now create core specific applications and launch them together by editing one of the applications launch.json to include all platform ELFs.
 
