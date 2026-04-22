@@ -21,6 +21,6 @@ Each core will need its own project in vitis. Vitis will only allow one core to 
 ## Non-Cache Coherency Communication
 Without cache coherency you will have to invalidate or flush memory ranges to pull or send to RAM for in. This is nessicary as the cache will only ever flush or invalidate when it has reason to. This occurs when data has been pushed out of cache due to lack of use or first time used since the start or a flush. To manually manage cache use the code below:
 
-     `#include "xil_cache.h"
-     `Xil_DCacheInvalidateRange(address, length); // before ram read`
-     `Xil_DCacheFlushRange(address, length); // after ram write`
+     #include "xil_cache.h"
+     Xil_DCacheInvalidateRange(address, length); // before ram read
+     Xil_DCacheFlushRange(address, length); // after ram write
