@@ -11,5 +11,5 @@ This project was created as a senior project for the Electrical, Electronics, an
 
 ## Project Contributers
 | Jonathan Ekman | Brenden Moran |
-| :--- |<img width="184" height="180" alt="Brenden_M_Headshotish" src="https://github.com/user-attachments/assets/0ad35cae-aca5-4be3-8219-3291068f8d0f" />|
-| Text, images, or links | More text or data |
+| :--- |:---|
+| Text, images, or links |<img width="184" height="180" alt="Brenden_M_Headshotish" src="https://github.com/user-attachments/assets/0ad35cae-aca5-4be3-8219-3291068f8d0f" />|
