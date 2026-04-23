@@ -9,44 +9,29 @@ This project assumes you are using the 2025.1 or later Vivaod/Vitis
 ## Project Context
 This project was created as a senior project for the Electrical, Electronics, and Computer Engineering Department at California State University Chico.
 
-## Project Contributers
+## Project Contributors
 
-<div style="display: flex; gap: 40px; align-items: flex-start;">
+### Jonathan Ekman
 
-<!-- Jonathan -->
-<div style="width: 50%;">
+**Headshot:**  
+*(Add image here)*
 
-<h3>Jonathan Ekman</h3>
-
-<p><strong>Headshot:</strong></p>
-<p>(Add image here)</p>
-
-<p><strong>About:</strong><br>
+**About:**  
 Something about past work / current title
-</p>
 
-<p><strong>Links:</strong><br>
-GitHub & LinkedIn
-</p>
+**Links:**  
+GitHub | LinkedIn
 
-</div>
+---
 
-<!-- Brenden -->
-<div style="width: 50%;">
+### Brenden Moran
 
-<h3>Brenden Moran</h3>
+**Headshot:**  
+![Brenden Headshot](https://github.com/user-attachments/assets/0ad35cae-aca5-4be3-8219-3291068f8d0f)
 
-<p><strong>Headshot:</strong></p>
-<img width="184" height="180" alt="Brenden Headshot"
-src="https://github.com/user-attachments/assets/0ad35cae-aca5-4be3-8219-3291068f8d0f" />
-
-<p><strong>About:</strong><br>
-Computer Engineering Student at California State University Chico<br>
+**About:**  
+Computer Engineering Student at California State University, Chico  
 Silicon Engineer at Microsoft
-</p>
 
-<p><strong>Links:</strong><br>
-GitHub & LinkedIn
-</p>
-
-</div>
+**Links:**  
+GitHub | LinkedIn
