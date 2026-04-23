@@ -20,7 +20,7 @@ This project was created as a senior project for the Electrical, Electronics, an
 Something about past work / current title
 
 **Links:**  
-GitHub | LinkedIn
+[GitHub](https://github.com/SirNomzAlot) | [LinkedIn](https://www.linkedin.com/in/jonathan-ekman-68847239b/)
 
 ---
 
@@ -34,7 +34,7 @@ Computer Engineering Student at California State University, Chico
 Silicon Engineer at Microsoft
 
 **Links:**  
-[GitHub](https://github.com/Brenden-Moran) | LinkedIn
+[GitHub](https://github.com/Brenden-Moran) | [LinkedIn](www.linkedin.com/in/brenden-moran)
 
 ---
 
