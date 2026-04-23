@@ -38,6 +38,10 @@ GitHub | LinkedIn
 
 ---
 
-## Project Advisor
+## Project Advisor: Dr. Reza Khani
 
-**Dr. Reza Khani**
+**Headshot:**  
+<img width="222" height="220" alt="Dr_Reza_Headshot" src="https://github.com/user-attachments/assets/94933973-2951-4410-8871-c7a0c74170ba" />
+
+**About:**  
+Assistant Professor at California State University, Chico
