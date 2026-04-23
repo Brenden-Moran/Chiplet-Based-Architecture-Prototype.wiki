@@ -34,7 +34,7 @@ Computer Engineering Student at California State University, Chico
 Silicon Engineer at Microsoft
 
 **Links:**  
-GitHub | LinkedIn
+[GitHub](https://github.com/Brenden-Moran) | LinkedIn
 
 ---
 
