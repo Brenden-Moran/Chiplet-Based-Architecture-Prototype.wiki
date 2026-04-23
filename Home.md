@@ -35,3 +35,9 @@ Silicon Engineer at Microsoft
 
 **Links:**  
 GitHub | LinkedIn
+
+---
+
+## Project Advisor
+
+**Dr. Reza Khani**
