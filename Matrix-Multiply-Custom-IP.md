@@ -28,7 +28,7 @@ The accelerator was first written in SystemVerilog:
 <p align="center">
   <img width="787" height="557" alt="Systolic Array Setup" src="https://github.com/user-attachments/assets/71c10431-d448-414c-af03-0ff948dc3f07" />
   <br>
-  <em>Figure 1: Systolic Array Setup</em>
+  <em>Figure 1: Systolic Array</em>
 </p>
 
 <p align="center">
