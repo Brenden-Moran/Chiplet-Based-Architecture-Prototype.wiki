@@ -25,11 +25,23 @@ The accelerator was first written in SystemVerilog:
   - Processing Elements (PEs)
   - Control logic
 
-<img width="787" height="557" alt="Screenshot 2026-04-28 094911" src="https://github.com/user-attachments/assets/71c10431-d448-414c-af03-0ff948dc3f07" />
-<img width="344" height="255" alt="Screenshot 2026-04-28 094919" src="https://github.com/user-attachments/assets/f2445c1b-f71d-443a-a63e-64bfa3aa337e" />
+<p align="center">
+  <img width="787" height="557" alt="Systolic Array Setup" src="https://github.com/user-attachments/assets/71c10431-d448-414c-af03-0ff948dc3f07" />
+  <br>
+  <em>Figure 1: Systolic Array Setup</em>
+</p>
 
+<p align="center">
+  <img width="344" height="255" alt="Processing Element" src="https://github.com/user-attachments/assets/f2445c1b-f71d-443a-a63e-64bfa3aa337e" />
+  <br>
+  <em>Figure 2: Processing Element (PE)</em>
+</p>
 
-Images borrowed from ([1] A. Peiris, “Ashan’s Blog: Digital design of systolic array architecture for matrix multiplication,” Ashan’s Blog, Aug. 01, 2015. https://ashanpeiris.blogspot.com/2015/08/digital-design-of-systolic-array.html)
+<p align="center">
+  <sub>
+    Images adapted from [1] A. Peiris, “Digital design of systolic array architecture for matrix multiplication,” 2015.
+  </sub>
+</p>
 
 
 ---
