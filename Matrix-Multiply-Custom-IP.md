@@ -134,13 +134,13 @@ In C code:
 The accelerator performs matrix multiplication:
 
 \[
-C = A \cdot B
+$C = A \cdot B$
 \]
 
 Then software computes:
 
 \[
-\text{trace}(C)
+$\text{trace}(C)$
 \]
 
 This trace is used for digit classification.
