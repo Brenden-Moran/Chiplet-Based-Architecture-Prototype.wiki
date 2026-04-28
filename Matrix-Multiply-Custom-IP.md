@@ -87,3 +87,8 @@ In C code:
   ```c
   accel_write(REG_N, 8);
   accel_write(REG_CONTROL, 1);
+
+### Data Movement
+
+```c
+XAxiDma_SimpleTransfer(...); // Send/receive matrices
