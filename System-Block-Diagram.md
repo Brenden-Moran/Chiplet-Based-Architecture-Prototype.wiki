@@ -109,7 +109,7 @@ The system operates in the following sequence:
 
 - Performs:
   \[
-  C = A \cdot B
+  $C = A \cdot B$
   \]
 
 - Designed as a **streaming systolic array**
