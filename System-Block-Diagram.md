@@ -84,7 +84,7 @@ The system operates in the following sequence:
 
 ---
 
-###  Custom Accelerator (Matrix Multiply IP)
+###  Custom Accelerator SoC (Matrix Multiply IP)
 
 - Performs:
   \[
