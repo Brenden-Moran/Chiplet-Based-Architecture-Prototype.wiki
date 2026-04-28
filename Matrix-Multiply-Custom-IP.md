@@ -81,6 +81,8 @@ Using Vivado:
 
 ## Step 5: Software Integration
 
+### Data Movement
+
 In C code:
 
 - Write to AXI-Lite registers:
@@ -88,7 +90,7 @@ In C code:
   accel_write(REG_N, 8);
   accel_write(REG_CONTROL, 1);
 
-### Data Movement
+- Write to AXI-Stream through DMAs
 
 ```c
 XAxiDma_SimpleTransfer(...); // Send/receive matrices
