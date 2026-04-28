@@ -145,3 +145,7 @@ The system operates in the following sequence:
 ## Key Design Idea
 
 > The processor orchestrates execution, while the accelerator performs compute-heavy operations, and the APM measures system performance.
+
+## Conclusions
+
+### Future Improvements
