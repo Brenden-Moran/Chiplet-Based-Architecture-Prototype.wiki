@@ -117,8 +117,6 @@ In C code:
       XAXIDMA_DEVICE_TO_DMA
   );
 
----
-
 ### Software Flow
 
 - Loads input matrices into DDR memory  
