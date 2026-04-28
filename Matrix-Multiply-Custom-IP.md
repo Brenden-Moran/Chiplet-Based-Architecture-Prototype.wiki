@@ -92,5 +92,5 @@ In C code:
 
 - Write to AXI-Stream through DMAs
 
-```c
-XAxiDma_SimpleTransfer(...); // Send/receive matrices
+  ```c
+  XAxiDma_SimpleTransfer(...); // Send/receive matrices
