@@ -93,4 +93,26 @@ In C code:
 - Write to AXI-Stream through DMAs
 
   ```c
-  XAxiDma_SimpleTransfer(...); // Send/receive matrices
+// Send matrix A to accelerator
+XAxiDma_SimpleTransfer(
+    &DmaA,
+    (UINTPTR)DDR_A_BASE,
+    MAT_BYTES(N_DIGIT),
+    XAXIDMA_DMA_TO_DEVICE
+);
+
+// Send matrix B to accelerator
+XAxiDma_SimpleTransfer(
+    &DmaB,
+    (UINTPTR)DDR_B_BASE,
+    MAT_BYTES(N_DIGIT),
+    XAXIDMA_DMA_TO_DEVICE
+);
+
+// Receive result matrix C from accelerator
+XAxiDma_SimpleTransfer(
+    &DmaC,
+    (UINTPTR)DDR_C_BASE,
+    MAT_BYTES(N_DIGIT),
+    XAXIDMA_DEVICE_TO_DMA
+);
