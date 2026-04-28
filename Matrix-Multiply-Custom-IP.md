@@ -116,3 +116,69 @@ In C code:
       MAT_BYTES(N_DIGIT),
       XAXIDMA_DEVICE_TO_DMA
   );
+
+---
+
+### Software Flow
+
+- Loads input matrices into DDR memory  
+- Starts DMA transfers for matrix A and matrix B  
+- Triggers the accelerator using AXI-Lite control  
+- Waits for computation to complete  
+- Reads result matrix from DDR  
+
+---
+
+## What the Hardware Computes
+
+The accelerator performs matrix multiplication:
+
+\[
+C = A \cdot B
+\]
+
+Then software computes:
+
+\[
+\text{trace}(C)
+\]
+
+This trace is used for digit classification.
+
+---
+
+## Key Advantages of Custom IP
+
+- Parallel computation via systolic array  
+- High throughput using AXI-Stream  
+- Offloads CPU from heavy computation  
+- Easily reusable and scalable design  
+
+---
+
+## Hardware/Software Partitioning
+
+### Hardware
+
+- Matrix multiplication  
+- Data streaming (AXI-Stream)  
+- High-speed parallel computation  
+
+### Software
+
+- Control signals (`start`, `N`)  
+- Data preparation (loading matrices into DDR)  
+- DMA orchestration  
+- Result processing (trace + classification)  
+
+---
+
+## Summary
+
+The custom accelerator enables a **hardware/software co-design** approach:
+
+- Hardware performs fast matrix operations  
+- Software handles control and decision logic  
+- AXI infrastructure connects all components efficiently  
+
+This results in both **performance gains** and **design flexibility**.
