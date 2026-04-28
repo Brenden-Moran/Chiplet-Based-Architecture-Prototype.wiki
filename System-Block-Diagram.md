@@ -44,11 +44,6 @@ The system operates in the following sequence:
   - Read results
   - Compute trace + classification
 
->  **Image Suggestion:** Zoom-in of RISC-V block  
-> Highlight:
-> - Instruction/data memory
-> - AXI connections
-
 ---
 
 ###  Local Memory (BRAM)
@@ -58,11 +53,6 @@ The system operates in the following sequence:
   - Startup code
 - Provides **fast instruction access**
 
->  **Image Suggestion:** Close-up of LMB + BRAM subsystem  
-> Label:
-> - ILMB/DLMB
-> - BRAM controller
-
 ---
 
 ###  DDR Memory
@@ -71,9 +61,6 @@ The system operates in the following sequence:
   - Input matrices
   - Output matrices
 - Used for **large data buffers**
-
->  **Image Suggestion:** Highlight DDR + memory path  
-> Show connection to SmartConnect
 
 ---
 
@@ -85,9 +72,6 @@ The system operates in the following sequence:
   - Accelerator
   - DDR
 
->  **Image Suggestion:** Highlight SmartConnect block  
-> Label master/slave directions
-
 ---
 
 ###  DMA Engines (3x AXI DMA)
@@ -97,11 +81,6 @@ The system operates in the following sequence:
 - DMA C → receives matrix C
 
 - Enables **high-throughput streaming without CPU overhead**
-
->  **Image Suggestion:** Zoom-in of DMA blocks  
-> Show arrows:
-> - Memory → Accelerator
-> - Accelerator → Memory
 
 ---
 
@@ -115,9 +94,6 @@ The system operates in the following sequence:
 - Designed as a **streaming systolic array**
 - Uses AXI-Stream interfaces for high-speed data movement
 
->  **Image Suggestion:** Highlight accelerator block  
-> Add label: "Custom IP"
-
 ---
 
 ### AXI Performance Monitor (APM)
@@ -128,9 +104,6 @@ The system operates in the following sequence:
   - Throughput
 
 - Connected to **AXI-Stream output of accelerator**
-
->  **Image Suggestion:** Highlight APM block  
-> Show connection to output stream
 
 ---
 
