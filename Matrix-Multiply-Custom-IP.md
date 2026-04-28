@@ -39,7 +39,7 @@ The accelerator was first written in SystemVerilog:
 
 <p align="center">
   <sub>
-    Images adapted from [1] A. Peiris, “Digital design of systolic array architecture for matrix multiplication,” 2015.
+    Images adapted from A. Peiris, “Ashan’s Blog: Digital design of systolic array architecture for matrix multiplication,” Ashan’s Blog, Aug. 01, 2015. https://ashanpeiris.blogspot.com/2015/08/digital-design-of-systolic-array.html. 
   </sub>
 </p>
 
