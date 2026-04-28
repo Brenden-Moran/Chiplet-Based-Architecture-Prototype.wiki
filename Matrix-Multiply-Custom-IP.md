@@ -53,7 +53,11 @@ The design was wrapped with:
 - **AXI-Stream interfaces**
   - For matrix inputs/outputs
 
-<img width="778" height="603" alt="Screenshot 2026-04-28 094100" src="https://github.com/user-attachments/assets/1f558c71-cdfc-443f-b252-72721490016d" />
+<p align="center">
+  <img width="778" height="603" alt="AXI Stream Interfaces" src="https://github.com/user-attachments/assets/1f558c71-cdfc-443f-b252-72721490016d" />
+  <br>
+  <em>Figure 3: AXI-Stream Interfaces</em>
+</p>
 
 - **AXI-Lite interface**
   - For control registers:
@@ -61,8 +65,11 @@ The design was wrapped with:
     - `done`
     - `N` (matrix size)
 
-<img width="781" height="602" alt="Screenshot 2026-04-28 094204" src="https://github.com/user-attachments/assets/6d66a96a-40e9-4db5-a054-49552842e526" />
-
+<p align="center">
+  <img width="781" height="602" alt="AXI Lite Interfaces" src="https://github.com/user-attachments/assets/6d66a96a-40e9-4db5-a054-49552842e526" />
+  <br>
+  <em>Figure 4: AXI-Lite Interface</em>
+</p>
 
 ---
 
@@ -77,8 +84,11 @@ Using Vivado:
    - Register map
 4. Generate IP
 
-<img width="1123" height="634" alt="Screenshot 2026-04-28 094433" src="https://github.com/user-attachments/assets/665652b9-3f1b-4e7e-9144-0411c706c32b" />
-
+<p align="center">
+  <img width="1123" height="634" alt="IP Packaging Wizard" src="https://github.com/user-attachments/assets/665652b9-3f1b-4e7e-9144-0411c706c32b" />
+  <br>
+  <em>Figure 5: IP Packaging Wizard</em>
+</p>
 
 ---
 
@@ -90,8 +100,11 @@ Using Vivado:
   - AXI-Lite to processor
   - Clock/reset signals
 
-<img width="1054" height="752" alt="Screenshot 2026-04-28 094800" src="https://github.com/user-attachments/assets/860c5316-a82a-4385-93a7-f5440f10e2a5" />
-
+<p align="center">
+  <img width="1054" height="752" alt="Accelerator IP Connections" src="https://github.com/user-attachments/assets/860c5316-a82a-4385-93a7-f5440f10e2a5" />
+  <br>
+  <em>Figure 6: Accelerator IP Connections in Block Design</em>
+</p>
 
 ---
 
