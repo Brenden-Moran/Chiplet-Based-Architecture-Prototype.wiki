@@ -15,11 +15,10 @@ uint32_t coreID() {
 ```
 ## Configuration Tree
 
-* Microblaze Configuration
-    * Advanced Settings
-        * Interrupts and Reset
-            * mhartid
-            * reset vector
+<img width="406" height="168" alt="image" src="https://github.com/user-attachments/assets/7a05af7b-af2c-4467-8871-5c9123184118" />
+
+<img width="661" height="437" alt="image" src="https://github.com/user-attachments/assets/d04f45ad-f3b0-410f-9434-d63d55bf849c" />
+
 
 ## Cache Coherency
 Cache coherency is highly recommend for multi-core projects using caches. Without it you will have to manually flush and invalidate cache to communicate between the cores. Cache coherency requires specific options to be enabled and disable to work, check the microblaze documentation for the specific requirements. Although cache coherency makes multi-core programming easier some FPGAs do not support it.
