@@ -24,7 +24,16 @@ uint32_t coreID() {
 Cache coherency is highly recommend for multi-core projects using caches. Without it you will have to manually flush and invalidate cache to communicate between the cores. Cache coherency requires specific options to be enabled and disable to work, check the microblaze documentation for the specific requirements. Although cache coherency makes multi-core programming easier some FPGAs do not support it.
 
 # Multi-Core in Vitis
-Each core will need its own project in vitis. Vitis will only allow one core to be added to a platform on creation so you will have to add the other in the configuration after creation. Next you can now create core specific applications and launch them together by editing one of the applications launch.json to include all platform ELFs.
+Each core will need its own project in vitis. Vitis will only allow one core to be added to a platform on creation so you will have to add the other in the configuration after creation. 
+
+<img width="370" height="161" alt="image" src="https://github.com/user-attachments/assets/6dfbf7ec-7ec0-429b-b050-ece2c7b803c2" />
+
+
+Next you can now create core specific applications and launch them together by editing one of the applications launch.json to include all platform ELFs.
+
+<img width="197" height="160" alt="image" src="https://github.com/user-attachments/assets/0ba225e1-707b-454e-a554-521c8ff43ee4" />
+<img width="1133" height="221" alt="image" src="https://github.com/user-attachments/assets/1f6d75a4-0e38-4add-93f2-d3f45c6091c3" />
+
 
 ## Communication Without Coherency
 Without cache coherency you will have to invalidate or flush memory ranges to pull or send to RAM for inter-core communication. This is necessary as the cache will only ever flush or invalidate when it has reason to. This occurs when data has been pushed out of cache due to lack of use or first time used since the start or a flush. To manually manage cache use the code below:
