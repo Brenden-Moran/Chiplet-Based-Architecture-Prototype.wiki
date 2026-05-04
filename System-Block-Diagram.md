@@ -121,4 +121,16 @@ The system operates in the following sequence:
 
 ## Conclusions
 
+The implemented system successfully analyzes custom accelerator-based block diagrams as intended. By integrating the custom accelerator within a system-on-chip (SoC) and utilizing tools such as the APM, MicroBlaze V processor, and Vivado design suite, key performance metrics including latency, bandwidth, and resource utilization were measured and evaluated. Experimental results show approximately a 3× reduction in latency when the accelerator is properly integrated and utilized, demonstrating the significant performance benefits that specialized hardware accelerators can provide.
+
+Furthermore, the overall design framework is flexible and can be adapted to evaluate a wide range of accelerators or system configurations. By following the same design and analysis methodology, this platform can serve as a foundation for future work exploring the performance impact of various hardware acceleration strategies.
+
 ### Future Improvements
+
+Several areas for improvement have been identified for future development. First, the accelerator control logic can be enhanced by automating the start signal, eliminating the need for manual setting and resetting of the start pulse, this way the hardware can automatically reset the signal to 0. This would improve usability and enable smoother system integration.
+
+Additionally, further optimization of resource utilization is desirable. While resource efficiency was not a primary focus of this project, reducing logic usage could provide insight into tradeoffs between area, latency, and overall performance.
+
+Finally, introducing pipelining into the accelerator design would allow multiple matrix operations to be processed concurrently, rather than sequentially. This enhancement has the potential to significantly improve throughput and further reduce effective latency.
+
+As for measurments, we would liek to add another APM to the system which is in control of cache measurments such as hits and misses. We have a working prototype of how this APM would connect and follow the cache but we are lacking the implementation into our final project. This along with a standard throughput measurment is very desirable to add to our project.
