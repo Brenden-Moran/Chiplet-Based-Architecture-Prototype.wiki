@@ -31,6 +31,9 @@ The accelerator was first written in SystemVerilog:
   <em>Figure 1: Systolic Array</em>
 </p>
 
+<img width="519" height="467" alt="image" src="https://github.com/user-attachments/assets/771cecd3-8371-4fab-8eec-6c0df0c32540" />
+
+
 <p align="center">
   <img width="344" height="255" alt="Processing Element" src="https://github.com/user-attachments/assets/f2445c1b-f71d-443a-a63e-64bfa3aa337e" />
   <br>
