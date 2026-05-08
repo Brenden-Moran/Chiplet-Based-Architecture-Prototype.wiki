@@ -18,7 +18,7 @@ This project was created as a senior project for the Electrical, Electronics, an
 
 
 **About:**  
-Something about past work / current title
+Undergraduate EE Student at Chico State
 
 **Links:**  
 [GitHub](https://github.com/SirNomzAlot) | [LinkedIn](https://www.linkedin.com/in/jonathan-ekman-68847239b/)
