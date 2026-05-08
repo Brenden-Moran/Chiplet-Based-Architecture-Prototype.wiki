@@ -14,7 +14,8 @@ This project was created as a senior project for the Electrical, Electronics, an
 ### Jonathan Ekman
 
 **Headshot:**  
-![Screenshot 2026-05-08 091858](https://github.com/user-attachments/assets/b9284078-1e01-42fd-b27c-2d335cc9137c)
+<img width="247" height="281" alt="Screenshot 2026-05-08 092121" src="https://github.com/user-attachments/assets/94f5a7b9-a2c4-48e2-857e-2d64704bc04e" />
+
 
 **About:**  
 Something about past work / current title
